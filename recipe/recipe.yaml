@@ -22,10 +22,10 @@ source:
       - patches/0004-Add-conda-forge-include-dirs-to-list-of-include-dirs.patch
       - patches/0005-Make-test_aot-importable-without-a-GPU-backend.patch
   - url: https://github.com/llvm/llvm-project/archive/${{ llvm_commit }}.tar.gz
-    sha256: 975ad64f584955a714bddd1a3413db14ba3c8cca8292dc020ab58ac4c09decad
+    sha256: eaad2e6d8fd2fca75b0c1dc27ce7662d059a3307e1e73251b200c1f69adc3a7c
     target_directory: llvm-project
   - url: https://github.com/llvm/llvm-project/archive/${{ amd_llvm_commit }}.tar.gz
-    sha256: d3b733961dc1b4de40bfd3bed5fd10e417336f54da20d586f5b3b5ff7aca72bf
+    sha256: 15fd8afa506da62cb37eb73ff59c559fb5b5f4135bf1b35825cbd31827991d2d
     target_directory: llvm-project-amd
 
 build:
