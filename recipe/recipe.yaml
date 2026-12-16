@@ -2,7 +2,7 @@ context:
   version: "3.8.0"
   # cmake/llvm-info.json
   llvm_commit: 5f07f818b51b786b0a87b4e514882600ecba112f
-  build_number: 0
+  build_number: 1
 
 recipe:
   name: triton
