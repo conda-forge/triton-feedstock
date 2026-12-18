@@ -131,6 +131,9 @@ outputs:
             - triton
             - triton._C.libtriton
           pip_check: true
+      # TODO: drop this condition once pytorch-cpu publishes free-threaded builds
+      # (https://github.com/conda-forge/pytorch-cpu-feedstock/pull/589);
+      # until then this test environment cannot be solved on free-threaded python
       - if: not is_freethreading
         then:
           - files:
