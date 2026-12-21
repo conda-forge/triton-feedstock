@@ -20,6 +20,13 @@ docker_image:
 - quay.io/condaforge/linux-anvil-x86_64:alma10
 github_actions_labels:
 - blacksmith-16vcpu-ubuntu-2404
+is_freethreading:
+- false
+- false
+- false
+- false
+- false
+- true
 pin_run_as_build:
   python:
     min_pin: x.x
@@ -30,12 +37,15 @@ python:
 - 3.13.* *_cp313
 - 3.14.* *_cp314
 - 3.15.* *_cp315
+- 3.15.* *_cp315t
 target_platform:
 - linux-64
 zip_keys:
 - - cxx_compiler_version
   - c_stdlib_version
   - cuda_compiler_version
+- - python
+  - is_freethreading
 zlib:
 - '1'
 zstd:
