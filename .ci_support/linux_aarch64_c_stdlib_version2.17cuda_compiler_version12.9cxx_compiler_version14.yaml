@@ -22,13 +22,6 @@ docker_image:
 - quay.io/condaforge/linux-anvil-aarch64:alma10
 github_actions_labels:
 - blacksmith-16vcpu-ubuntu-2404-arm
-is_freethreading:
-- false
-- false
-- false
-- false
-- false
-- true
 pin_run_as_build:
   python:
     min_pin: x.x
@@ -47,8 +40,6 @@ zip_keys:
   - c_stdlib_version
   - cuda_compiler_version
   - arm_variant_type
-- - python
-  - is_freethreading
 zlib:
 - '1'
 zstd:
